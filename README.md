@@ -6,6 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10-3.13](https://img.shields.io/badge/Python-3.10--3.13-3776AB.svg)](pyproject.toml)
 [![MCP Server](https://img.shields.io/badge/MCP-9_Core_Tools-0f766e.svg)](server.json)
+[![Glama MCP Server](https://glama.ai/mcp/servers/zcsnrgkh8c-ux/VoltPilot/badges/score.svg)](https://glama.ai/mcp/servers/zcsnrgkh8c-ux/VoltPilot)
 [![PyPI Package](https://img.shields.io/badge/PyPI-voltpilot_v0.5.0-3775A9.svg)](pyproject.toml)
 [![Tests](https://img.shields.io/badge/pytest-52%2F52_passing-16a34a.svg)](tests/)
 
@@ -89,6 +90,14 @@ docker run -i --rm voltpilot
 ```
 
 </details>
+
+### Try VoltPilot Online on Glama
+
+Before installing locally, you can inspect the [VoltPilot listing on Glama](https://glama.ai/mcp/servers/zcsnrgkh8c-ux/VoltPilot) to:
+- Browse all registered MCP tools, resources, and live quality/maintenance scores
+- Test the server directly in the browser using [MCP Inspector](https://glama.ai/mcp/inspector)
+
+[![VoltPilot MCP server](https://glama.ai/mcp/servers/zcsnrgkh8c-ux/VoltPilot/badges/card.svg)](https://glama.ai/mcp/servers/zcsnrgkh8c-ux/VoltPilot)
 
 ### Try These Prompts Immediately
 
