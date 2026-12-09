@@ -7,7 +7,7 @@
 [![Python 3.10-3.13](https://img.shields.io/badge/Python-3.10--3.13-3776AB.svg)](pyproject.toml)
 [![MCP Server](https://img.shields.io/badge/MCP-9_Core_Tools-0f766e.svg)](server.json)
 [![Glama MCP Server](https://glama.ai/mcp/servers/zcsnrgkh8c-ux/VoltPilot/badges/score.svg)](https://glama.ai/mcp/servers/zcsnrgkh8c-ux/VoltPilot)
-[![PyPI Package](https://img.shields.io/badge/PyPI-voltpilot_v0.5.0-3775A9.svg)](pyproject.toml)
+[![PyPI version](https://img.shields.io/pypi/v/voltpilot.svg)](https://pypi.org/project/voltpilot/)
 [![Tests](https://img.shields.io/badge/pytest-52%2F52_passing-16a34a.svg)](tests/)
 
 English | [简体中文](README_zh.md) | [7 Colab Tutorials](examples/) | [China Grid & Provincial BESS Pack (`--cn`)](docs/cn_localization.md)

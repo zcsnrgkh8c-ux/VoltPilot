@@ -10,6 +10,7 @@
 [![OpenDSS 确定性物理引擎](https://img.shields.io/badge/物理引擎-OpenDSS-0f766e)](voltpilot/engine.py)
 [![标准 MCP 协议](https://img.shields.io/badge/AI%20协议-MCP%209%20Core%20%2B%20CN%20Pack-6d28d9)](server.json)
 [![Glama MCP Server](https://glama.ai/mcp/servers/zcsnrgkh8c-ux/VoltPilot/badges/score.svg)](https://glama.ai/mcp/servers/zcsnrgkh8c-ux/VoltPilot)
+[![PyPI version](https://img.shields.io/pypi/v/voltpilot.svg)](https://pypi.org/project/voltpilot/)
 [![测试通过](https://img.shields.io/badge/pytest-52%2F52%20passed-16a34a)](tests/)
 [![中国最新配网国标](https://img.shields.io/badge/国标合规-DL%2FT%202041--2025%20%7C%20GB%2FT%2012325%20%7C%20GB%2FT%2015543-dc2626)](voltpilot/standards_data/)
 [![Eval v2](https://img.shields.io/badge/Eval%20v2%2040%E9%A2%98-4%20%E6%A8%A1%E5%9E%8B%E5%AE%9E%E6%B5%8B%2020--22.5%25%20%E2%86%92%20100%25-0284c7)](evals/leaderboard_v2.md)
